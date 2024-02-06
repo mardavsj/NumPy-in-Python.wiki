@@ -12,7 +12,7 @@ NumPy, which stands for Numerical Python, is a powerful library in Python used f
 
 * **Indexing and Slicing :-** Similar to Python lists, NumPy arrays support indexing and slicing operations, which allows you to access specific elements or sections of an array easily.
 
-<img src="https://i0.wp.com/techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/07/Uses-of-NumPy-1.jpg?resize=768%2C542&ssl=1" height="400" width="500" align="right"/>
+<img src="https://i0.wp.com/techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/07/Uses-of-NumPy-1.jpg?resize=768%2C542&ssl=1" height="450" width="500" align="right"/>
 
 ## Why use NumPy ?
 

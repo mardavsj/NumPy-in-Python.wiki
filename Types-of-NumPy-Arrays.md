@@ -66,4 +66,6 @@
   mat = np.matrix([[1, 2], [3, 4]])
 ```
 
+***
+
 _These are the main types of arrays in NumPy, each designed for specific use cases. Understanding these types will help you effectively utilize NumPy for various numerical computing tasks._

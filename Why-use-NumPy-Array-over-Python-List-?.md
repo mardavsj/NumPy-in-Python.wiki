@@ -25,6 +25,8 @@
 * NumPy provides optimized algorithms for linear algebra, Fourier transforms, random number generation, and other numerical operations.
 * These algorithms are implemented in highly optimized C and Fortran code, offering superior performance compared to equivalent Python implementations.
 
+***
+
 _Overall, NumPy arrays offer superior performance, memory efficiency, convenience, and versatility compared to Python lists, especially for numerical computing tasks. If you're working with numerical data or performing numerical computations in Python, using NumPy arrays is highly recommended for better performance and productivity._
 
 

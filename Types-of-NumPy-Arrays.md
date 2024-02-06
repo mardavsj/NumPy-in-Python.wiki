@@ -1,5 +1,3 @@
-### NumPy provides several types of arrays, each suited to different needs. Here's a breakdown of the most common types:
-
 ### One-dimensional Arrays 
 * These are similar to Python lists but with more functionality and optimized for numerical operations.
 * Represented as a single row or column of elements.

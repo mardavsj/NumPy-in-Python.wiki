@@ -1,9 +1,9 @@
 <img src="https://user-images.githubusercontent.com/50221806/86498222-c4c12800-bd39-11ea-9709-160ad4ba63e1.png" width="200" align="right"/>
 
-##  Introduction :
+##  Introduction 
 NumPy, which stands for Numerical Python, is a powerful library in Python used for numerical computations. It provides support for arrays, matrices, and a wide range of mathematical functions to operate on these arrays efficiently.
 
-## Key Features of NumPy :
+## Key Features of NumPy 
 * **Arrays :-** The fundamental data structure in NumPy is the ndarray (n-dimensional array). These arrays can be one-dimensional, two-dimensional, or even multi-dimensional. NumPy arrays are homogeneous, meaning they contain elements of the same data type, which allows for efficient computation.
 
 * **Mathematical Functions :-** NumPy provides a plethora of mathematical functions for performing operations like trigonometric functions, logarithms, exponentials, etc. on arrays efficiently. These functions are optimized and vectorized, which makes them significantly faster than traditional Python loops.
@@ -22,7 +22,7 @@ NumPy, which stands for Numerical Python, is a powerful library in Python used f
 
 * **Integration :-** NumPy integrates seamlessly with other libraries and tools in the scientific Python ecosystem, such as SciPy, pandas, Matplotlib, and scikit-learn, making it a cornerstone for scientific computing in Python.
 
-## Getting Started with NumPy : 
+## Getting Started with NumPy  
 To start using NumPy, you first need to install it using pip, Python's package manager. You can install NumPy by running the following command in your terminal or command prompt:
 ```bash
   pip install numpy
@@ -33,5 +33,5 @@ Once installed, you can import NumPy into your Python code using the following:
 ```
 Now you're ready to create NumPy arrays and perform various operations on them!
 
-## Conclusion : 
+## Conclusion 
 NumPy is an essential library for numerical computing in Python, offering efficient array operations, mathematical functions, and easy integration with other scientific computing libraries. Whether you're working with large datasets, performing complex mathematical computations, or developing machine learning models, NumPy is a valuable tool that can streamline your workflow and improve performance.

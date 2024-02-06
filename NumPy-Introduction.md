@@ -1,4 +1,4 @@
- # NumPy in Python ! <img src="https://user-images.githubusercontent.com/50221806/86498222-c4c12800-bd39-11ea-9709-160ad4ba63e1.png" width="120" align="right"/>
+<img src="https://user-images.githubusercontent.com/50221806/86498222-c4c12800-bd39-11ea-9709-160ad4ba63e1.png" width="200" align="right"/>
 
 ##  Introduction :
 NumPy, which stands for Numerical Python, is a powerful library in Python used for numerical computations. It provides support for arrays, matrices, and a wide range of mathematical functions to operate on these arrays efficiently.
